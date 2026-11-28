@@ -18,7 +18,7 @@
 <text x="36" y="48" text-anchor="middle" fill="#9a9aa8" font-size="8" font-family="ui-sans-serif, system-ui, sans-serif" letter-spacing="1.2">OVERALL</text>
 </g>
 <rect x="24" y="92" width="832" height="56" rx="10" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
-<g id="stream_logo_runguard" class="stream_logo" data-stream="runguard" transform="translate(35.0,107.0) scale(0.9000)" opacity="1.0"><!-- Shield + check — teal RMM mark (vector; no nested raster) -->
+<g id="stream_logo_runguard" class="stream_logo" data-stream="runguard" transform="translate(35.0,107.0) scale(0.9000)" opacity="0.42"><!-- Shield + check — teal RMM mark (vector; no nested raster) -->
   <rect width="20" height="20" rx="4" fill="#042f2e"/>
   <path fill="#2dd4bf" d="M10 2.6 L15.2 4.6 V9.2 C15.2 12.8 12.9 15.6 10 16.8 C7.1 15.6 4.8 12.8 4.8 9.2 V4.6 Z"/>
   <path fill="none" stroke="#042f2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7.2 9.6 L9.1 11.5 L13 7.4"/></g><use class="stream_logo" data-stream="runguard" href="#stream_logo_runguard" x="35.0" y="107.0" width="18" height="18" opacity="0"/>
@@ -139,7 +139,7 @@
 <rect x="785.0" y="296.0" width="55.0" height="8.0" rx="2" fill="rgba(255,255,255,0.11)" stroke="rgba(232,228,214,0.28)" stroke-width="0.85"/>
 <text x="812.5" y="314.0" text-anchor="middle" fill="#8a8e9a" font-size="7" font-family="ui-sans-serif, system-ui, sans-serif">Launch</text>
 <rect x="24" y="340" width="832" height="56" rx="10" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
-<g id="stream_logo_aat" class="stream_logo" data-stream="aat" transform="translate(35.0,355.0) scale(0.9000)" opacity="1.0"><!-- Real AAT launcher: OBD/ELM plug + car (copper #C47B4A) — from android vector -->
+<g id="stream_logo_aat" class="stream_logo" data-stream="aat" transform="translate(35.0,355.0) scale(0.9000)" opacity="0.42"><!-- Real AAT launcher: OBD/ELM plug + car (copper #C47B4A) — from android vector -->
   <rect width="20" height="20" rx="4" fill="#1A1D23"/>
   <g transform="translate(0.15 0.4) scale(0.182)">
     <path fill="#A8683A" d="M28,62 C30,54 38,50 48,49 L62,49 C72,50 80,54 82,62 L84,68 L26,68 Z"/>
@@ -258,7 +258,7 @@
 <rect x="785.0" y="544.0" width="55.0" height="8.0" rx="2" fill="rgba(255,255,255,0.11)" stroke="rgba(232,228,214,0.28)" stroke-width="0.85"/>
 <text x="812.5" y="562.0" text-anchor="middle" fill="#8a8e9a" font-size="7" font-family="ui-sans-serif, system-ui, sans-serif">Launch</text>
 <rect x="24" y="588" width="832" height="56" rx="10" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
-<g id="stream_logo_autosolana" class="stream_logo" data-stream="autosolana" opacity="1.0"><rect x="35.0" y="603.0" width="18" height="18" rx="4" fill="#14F195"/><text x="44.0" y="616.2" text-anchor="middle" fill="#0d1117" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">A</text></g>
+<g id="stream_logo_autosolana" class="stream_logo" data-stream="autosolana" opacity="0.42"><rect x="35.0" y="603.0" width="18" height="18" rx="4" fill="#0b8451"/><text x="44.0" y="616.2" text-anchor="middle" fill="#0d1117" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">A</text></g>
 <text x="66" y="608" fill="#f4f1ea" font-size="14" font-family="ui-monospace, SFMono-Regular, monospace">AutoSolana</text>
 <text x="66" y="624" fill="#c9cdd6" font-size="11" font-family="ui-sans-serif, system-ui, sans-serif">Paper desk, not live trading</text>
 <text x="430" y="616" fill="#f4f1ea" font-size="14" font-family="ui-monospace, SFMono-Regular, monospace">9.4%</text>
@@ -479,6 +479,6 @@
 <rect x="785.0" y="1040.0" width="55.0" height="8.0" rx="2" fill="rgba(255,255,255,0.11)" stroke="#ff7b72" stroke-width="1.4"/>
 <rect x="785.0" y="1040.0" width="41.2" height="8.0" rx="2" fill="#ff7b72"/>
 <text x="812.5" y="1058.0" text-anchor="middle" fill="#ff7b72" font-size="7" font-family="ui-sans-serif, system-ui, sans-serif">Launch</text>
-<text x="28" y="1104" fill="#9a9aa8" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">Code Δ 30m +3.9% · Δ 24h +0.0% · Δ 7d +0.0% · Δ 30d +0.0% (% LOC · roadmap % on ring)</text>
-<text x="28" y="1118" fill="#6f7380" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">2026-11-08T22:11:34Z · 6 chapters · striped = out of track · empty track = pending · sorted complexity → LOC</text>
+<text x="28" y="1104" fill="#9a9aa8" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">Code Δ 30m +0.0% · Δ 24h +0.0% · Δ 7d +9.7% · Δ 30d +5.6% (% LOC · roadmap % on ring)</text>
+<text x="28" y="1118" fill="#6f7380" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">2026-11-28T22:08:12Z · 6 chapters · striped = out of track · empty track = pending · sorted complexity → LOC</text>
 </svg>
