@@ -118,7 +118,7 @@
 <rect x="785.0" y="234.0" width="55.0" height="8.0" rx="2" fill="none" stroke="rgba(232,228,214,0.55)" stroke-width="1.15" stroke-dasharray="3 1.6"/>
 <text x="812.5" y="252.0" text-anchor="middle" fill="#8a8e9a" font-size="7" font-family="ui-sans-serif, system-ui, sans-serif">Launch</text>
 <rect x="24" y="278" width="832" height="56" rx="10" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
-<g id="stream_logo_fishspot" class="stream_logo" data-stream="fishspot" opacity="0.42"><rect x="35.0" y="293.0" width="18" height="18" rx="4" fill="#1e6788"/><text x="44.0" y="306.2" text-anchor="middle" fill="#0d1117" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">F</text></g>
+<g id="stream_logo_fishspot" class="stream_logo" data-stream="fishspot" opacity="1.0"><rect x="35.0" y="293.0" width="18" height="18" rx="4" fill="#38bdf8"/><text x="44.0" y="306.2" text-anchor="middle" fill="#0d1117" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">F</text></g>
 <text x="66" y="298" fill="#f4f1ea" font-size="14" font-family="ui-monospace, SFMono-Regular, monospace">FishSpot</text>
 <text x="66" y="314" fill="#c9cdd6" font-size="11" font-family="ui-sans-serif, system-ui, sans-serif">Nearby fishing lakes and a 1–10 bite score</text>
 <text x="430" y="306" fill="#f4f1ea" font-size="14" font-family="ui-monospace, SFMono-Regular, monospace">10.9%</text>
@@ -453,7 +453,7 @@
 <rect x="785.0" y="978.0" width="55.0" height="8.0" rx="2" fill="rgba(255,255,255,0.11)" stroke="rgba(232,228,214,0.28)" stroke-width="0.85"/>
 <text x="812.5" y="996.0" text-anchor="middle" fill="#8a8e9a" font-size="7" font-family="ui-sans-serif, system-ui, sans-serif">Launch</text>
 <rect x="24" y="1022" width="832" height="56" rx="10" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
-<g id="stream_logo_wash" class="stream_logo" data-stream="wash" transform="translate(35.0,1037.0) scale(0.9000)" opacity="0.42"><!-- Water drop - salmon/red (keep wash identity) -->
+<g id="stream_logo_wash" class="stream_logo" data-stream="wash" transform="translate(35.0,1037.0) scale(0.9000)" opacity="1.0"><!-- Water drop - salmon/red (keep wash identity) -->
   <rect width="20" height="20" rx="4" fill="#3f1513"/>
   <path fill="#ff7b72" d="M10 2.8 C10 2.8 15.2 9.2 15.2 12.4 A5.2 5.2 0 0 1 4.8 12.4 C4.8 9.2 10 2.8 10 2.8 Z"/>
   <ellipse cx="8.2" cy="11.2" rx="1.4" ry="2" fill="#ffd0cc" opacity=".55"/></g><use class="stream_logo" data-stream="wash" href="#stream_logo_wash" x="35.0" y="1037.0" width="18" height="18" opacity="0"/>
@@ -479,6 +479,6 @@
 <rect x="785.0" y="1040.0" width="55.0" height="8.0" rx="2" fill="rgba(255,255,255,0.11)" stroke="#ff7b72" stroke-width="1.4"/>
 <rect x="785.0" y="1040.0" width="41.2" height="8.0" rx="2" fill="#ff7b72"/>
 <text x="812.5" y="1058.0" text-anchor="middle" fill="#ff7b72" font-size="7" font-family="ui-sans-serif, system-ui, sans-serif">Launch</text>
-<text x="28" y="1104" fill="#9a9aa8" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">Code Δ 30m +0.1% · Δ 24h -3.2% · Δ 7d -3.1% · Δ 30d +2.3% (% LOC · roadmap % on ring)</text>
-<text x="28" y="1118" fill="#6f7380" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">2026-12-04T23:53:47Z · 6 chapters · striped = out of track · empty track = pending · sorted complexity → LOC</text>
+<text x="28" y="1104" fill="#9a9aa8" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">Code Δ 30m +0.3% · Δ 24h -3.0% · Δ 7d -2.8% · Δ 30d +2.6% (% LOC · roadmap % on ring)</text>
+<text x="28" y="1118" fill="#6f7380" font-size="9" font-family="ui-sans-serif, system-ui, sans-serif">2026-12-05T08:26:20Z · 6 chapters · striped = out of track · empty track = pending · sorted complexity → LOC</text>
 </svg>
