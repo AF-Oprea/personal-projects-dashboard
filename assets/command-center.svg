@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 2848.0" width="880" height="2848.0" role="img" aria-label="Command Center — Live Stream last 30 days (public)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 2218.0" width="880" height="2218.0" role="img" aria-label="Command Center — Live Stream last 30 days (public)">
 <title>Command Center (public)</title>
-<rect width="880" height="2848.0" rx="24" fill="#07080b"/>
-<rect x="1.2" y="1.2" width="877.6" height="2845.6" rx="22.8" fill="none" stroke="rgba(232,228,214,0.12)"/>
+<rect width="880" height="2218.0" rx="24" fill="#07080b"/>
+<rect x="1.2" y="1.2" width="877.6" height="2215.6" rx="22.8" fill="none" stroke="rgba(232,228,214,0.12)"/>
 <text x="24" y="46" fill="#f4f1ea" font-size="18" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="600">Command Center</text>
 <text x="24" y="64" fill="#6f7380" font-size="11" font-family="ui-sans-serif, system-ui, sans-serif">Live Stream · all updates · last 30 days · Europe/Bucharest · when · nick · action</text>
-<text x="856" y="52" fill="#6f7380" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace">2026-12-12 05:19 EET</text>
-<rect x="24" y="76" width="832" height="2720.0" rx="12" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
+<text x="856" y="52" fill="#6f7380" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace">2026-12-12 20:40 EET</text>
+<rect x="24" y="76" width="832" height="2090.0" rx="12" fill="#101218" stroke="rgba(232,228,214,0.08)"/>
 <text x="38" y="98" fill="#9a9aa8" font-size="11" font-family="ui-sans-serif, system-ui, sans-serif" letter-spacing="1.2">LIVE STREAM</text>
 <text x="842" y="98" fill="#6f7380" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace">last 30 days · Europe/Bucharest · when · nick · action</text>
 <defs>
 <clipPath id="live-stream-clip-pub">
-<rect x="24" y="76" width="832" height="2720.0"/>
+<rect x="24" y="76" width="832" height="2090.0"/>
 </clipPath>
 </defs>
 <g clip-path="url(#live-stream-clip-pub)">
 <text x="38" y="124" fill="#6f7380" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" letter-spacing="0.8">LAST 24H · 1</text>
 <circle cx="42" cy="136.0" r="3.5" fill="#22d3ee"/>
 <text x="52" y="140.0" fill="#c9cdd6" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">12-12 03:34 EET · EASM · status refresh</text>
-<text x="38" y="161.0" fill="#6f7380" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" letter-spacing="0.8">EARLIER IN 30D · 175</text>
+<text x="38" y="161.0" fill="#6f7380" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif" letter-spacing="0.8">EARLIER IN 30D · 133</text>
 <circle cx="42" cy="173.0" r="3.5" fill="#22d3ee"/>
 <text x="52" y="177.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">12-11 03:36 EET · EASM · status refresh</text>
 <circle cx="42" cy="188.0" r="3.5" fill="#22d3ee"/>
@@ -284,90 +284,6 @@
 <text x="52" y="2142.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:58 EET · AutoSolana · activity update</text>
 <circle cx="42" cy="2153.0" r="3.5" fill="#14F195"/>
 <text x="52" y="2157.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:48 EET · AutoSolana · bug fix</text>
-<circle cx="42" cy="2168.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2172.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:38 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2183.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2187.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:37 EET · AutoSolana · operator docs</text>
-<circle cx="42" cy="2198.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2202.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:35 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2213.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2217.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:34 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2228.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2232.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:34 EET · AutoSolana · documentation update</text>
-<circle cx="42" cy="2243.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2247.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:16 EET · AutoSolana · schema migration</text>
-<circle cx="42" cy="2258.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2262.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 20:11 EET · AutoSolana · tests updated</text>
-<circle cx="42" cy="2273.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2277.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:58 EET · AutoSolana · config tweak</text>
-<circle cx="42" cy="2288.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2292.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:57 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2303.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2307.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:56 EET · AutoSolana · tests updated</text>
-<circle cx="42" cy="2318.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2322.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:54 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2333.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2337.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:52 EET · AutoSolana · documentation update</text>
-<circle cx="42" cy="2348.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2352.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:51 EET · AutoSolana · cleanup removal</text>
-<circle cx="42" cy="2363.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2367.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:50 EET · AutoSolana · config tweak</text>
-<circle cx="42" cy="2378.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2382.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:44 EET · AutoSolana · feature work</text>
-<circle cx="42" cy="2393.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2397.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:43 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2408.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2412.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:34 EET · AutoSolana · documentation update</text>
-<circle cx="42" cy="2423.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2427.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:21 EET · AutoSolana · feature work</text>
-<circle cx="42" cy="2438.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2442.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 19:16 EET · AutoSolana · documentation update</text>
-<circle cx="42" cy="2453.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2457.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 18:51 EET · AutoSolana · roadmap gate update</text>
-<circle cx="42" cy="2468.0" r="3.5" fill="#22d3ee"/>
-<text x="52" y="2472.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 18:51 EET · EASM · status refresh</text>
-<circle cx="42" cy="2483.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2487.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 18:47 EET · AutoSolana · feature work</text>
-<circle cx="42" cy="2498.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2502.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 18:44 EET · AutoSolana · feature work</text>
-<circle cx="42" cy="2513.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2517.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 18:41 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2528.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2532.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 18:38 EET · AutoSolana · roadmap gate update</text>
-<circle cx="42" cy="2543.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2547.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 15:04 EET · AutoSolana · roadmap gate update</text>
-<circle cx="42" cy="2558.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2562.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:48 EET · AutoSolana · roadmap gate update</text>
-<circle cx="42" cy="2573.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2577.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:48 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2588.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2592.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:46 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2603.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2607.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:46 EET · AutoSolana · roadmap gate update</text>
-<circle cx="42" cy="2618.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2622.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:42 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2633.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2637.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:41 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2648.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2652.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:40 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2663.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2667.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:05 EET · AutoSolana · roadmap gate update</text>
-<circle cx="42" cy="2678.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2682.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:04 EET · AutoSolana · tests updated</text>
-<circle cx="42" cy="2693.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2697.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:03 EET · AutoSolana · feature work</text>
-<circle cx="42" cy="2708.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2712.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 14:00 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2723.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2727.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 13:59 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2738.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2742.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 13:57 EET · AutoSolana · feature work</text>
-<circle cx="42" cy="2753.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2757.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 13:54 EET · AutoSolana · activity update</text>
-<circle cx="42" cy="2768.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2772.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 13:53 EET · AutoSolana · tests updated</text>
-<circle cx="42" cy="2783.0" r="3.5" fill="#14F195"/>
-<text x="52" y="2787.0" fill="#9a9aa8" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">11-12 13:52 EET · AutoSolana · activity update</text>
 </g>
-<text x="24" y="2834.0" fill="#6f7380" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">v0.2.3 · public · Live Stream · last 30 days · Europe/Bucharest · 1 in 24h · 176 in 30d · when · nick · action</text>
+<text x="24" y="2204.0" fill="#6f7380" font-size="10" font-family="ui-monospace, SFMono-Regular, monospace">v0.2.3 · public · Live Stream · last 30 days · Europe/Bucharest · 1 in 24h · 134 in 30d · when · nick · action</text>
 </svg>
